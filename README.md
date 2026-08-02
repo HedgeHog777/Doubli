@@ -1,7 +1,4 @@
 # Doubli
-Антитіндер
-
-# Doubli
 
 Анти-Tinder.
 
