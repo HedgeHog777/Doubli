@@ -92,3 +92,70 @@ Not another feed to scroll. Not another profile to judge. Start with the activit
 ## 10. Current status
 
 This document defines the initial product direction and a proposed MVP. It is a working hypothesis, not a claim that the product or its user needs have been validated.
+
+
+## 11. Open-source and public-interest commitment
+
+Doubli is intended to be a fully open-source project, not a conventional venture-backed platform whose growth depends on maximizing engagement or extracting value from users.
+
+The project should be built around a simple promise:
+
+**The platform exists to help people connect, not to monetize their loneliness.**
+
+This is a product and governance commitment, not merely a repository visibility setting.
+
+### Principles
+
+- **Open development:** source code, issue tracking, roadmap, and meaningful technical decisions should be publicly inspectable.
+- **Self-hostability:** aim to make the application deployable by independent communities and operators, with documented setup and backup procedures.
+- **Data respect:** do not sell personal data, build advertising profiles, or make user data the business model.
+- **No engagement traps:** no artificial scarcity, manipulative notifications, pay-to-be-seen mechanics, or intentionally addictive feed loops.
+- **Feature fairness:** essential safety, discovery, and communication features should not be locked behind a paid tier.
+- **Transparent costs:** publish what it costs to operate the official service and how community contributions are used.
+- **Community governance:** invite users and contributors to influence priorities, moderation policy, and project direction through documented processes.
+
+## 12. Sustainability and minimal monetization
+
+The financial goal is sustainability, not maximum revenue.
+
+Potential funding mechanisms, in order of preference:
+1. Voluntary donations and recurring community support.
+2. Transparent sponsorships that do not influence ranking, recommendations, or user experience.
+3. Optional paid conveniences that do not create social or safety disadvantages.
+4. Cost-based fees for operating the hosted instance, where necessary and clearly disclosed.
+
+The project should avoid:
+- Selling or renting user data.
+- Behavioral advertising.
+- Paid boosts, visibility auctions, or ranking manipulation.
+- Charging users to contact people or respond to invitations.
+- Paywalling core safety features.
+- Hidden fees or confusing subscription mechanics.
+
+The official hosted service may need modest limits or optional contributions to cover infrastructure, moderation, storage, and abuse prevention. The self-hosted version should remain available under the chosen open-source license.
+
+## 13. Trust as the competitive advantage
+
+Doubli should compete through credibility and user trust rather than marketing spend or monetization pressure.
+
+That requires measurable practices:
+- Publicly documented privacy and moderation policies.
+- Clear explanation of what data is collected and why.
+- Data export and account deletion.
+- Security issue reporting and responsible disclosure.
+- Public changelog and transparent incident communication.
+- Clear separation between community governance and any commercial sponsorship.
+
+A useful test for every product decision:
+
+**Would this still be a good decision if it increased user trust but generated no additional revenue?**
+
+If not, the decision deserves scrutiny.
+
+## 14. Open decisions
+
+- Which license best protects the project's open-source commitment while allowing broad reuse?
+- Should the official service be donation-supported, cost-based, or both?
+- What governance model is realistic for a small project before a community exists?
+- Which operational costs (hosting, email, moderation, abuse prevention, backups) must be covered first?
+- What safeguards prevent sponsors or donors from buying influence?
