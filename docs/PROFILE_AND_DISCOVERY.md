@@ -86,13 +86,19 @@ Use clear, non-punitive semantics:
 
 A Pass is private. It must not notify the other person, reduce their public reputation, or appear as a negative score.
 
-A Like is also private unless the product's connection rules make it relevant to both users.
+Likes are visible to their recipients immediately. The recipient can see who sent the Like and open that person's full profile without paying, matching, or completing another action.
 
-### Mutual interest
+A Like is not a hidden teaser or a monetization opportunity. Doubli must never blur the sender's photo, hide their identity, conceal the incoming-Likes list, or charge users to reveal who is interested in them.
 
-A mutual Like may create a **Connection**. A Connection is a lightweight indication that both people are open to contact; it is not a promise, relationship status, or proof of compatibility.
+### Mutual interest and messaging
 
-Only after mutual interest should direct person-to-person messaging become available, unless the users are already interacting in the context of an accepted activity.
+A mutual Like creates a **Connection** and unlocks direct person-to-person messaging.
+
+A Connection is a lightweight indication that both people are open to contact; it is not a promise, relationship status, or proof of compatibility. It does not unlock profile information that was previously hidden: the sender's profile was already visible to the recipient.
+
+Users may review incoming Likes and decide whether to Like back. Until interest is mutual, the Like sender is visible but the personal chat remains locked. Users can still communicate in the context of an accepted activity, where activity-specific messaging is available.
+
+The mutual-Like gate applies to opening a new personal conversation—not to seeing who expressed interest or evaluating their profile.
 
 ### Important separation
 
@@ -134,7 +140,8 @@ Doubli should not implement:
 - Public dislike counts or negative reputation scores.
 - Paid profile boosts or paid priority in discovery.
 - Artificially limited Likes that can be purchased.
-- Paywalls for seeing mutual interest or responding to a connection.
+- Paywalls, blurred profiles, hidden identities, or paid reveals for seeing who Liked a user.
+- Paid access to incoming Likes or to the ability to Like back.
 - Hidden ranking rules that reward frequent use over meaningful interactions.
 - Notifications designed to create anxiety or false urgency.
 
@@ -145,15 +152,15 @@ Doubli should not implement:
 3. User chooses whether to appear in people discovery.
 4. User discovers activities as the primary experience.
 5. User may optionally browse people and Like or Pass.
-6. A mutual Like creates a Connection.
-7. Users can communicate in the context permitted by the connection or activity rules.
-8. Either user can block, report, disconnect, or leave an activity at any time.
+6. Incoming Likes are shown with the sender's identity and full profile; the recipient decides whether to Like back.
+7. A mutual Like creates a Connection and unlocks personal messaging.
+8. Users can also communicate in the context of an accepted activity, where activity-specific messaging is available.
+9. Either user can block, report, disconnect, or leave an activity at any time.
 
 ## 9. Product questions to validate
 
 - Should people discovery be available immediately, or only after users have added a few interests?
-- Should a mutual Like open a chat immediately, or first create a connection request that can be accepted?
-- Should users be able to send a short introductory note with a Like?
+- Should users be able to send a short introductory note with a Like, or should the first personal message require a mutual Like?
 - How many photos should the initial gallery support?
 - Which profile fields should be visible publicly versus after mutual interest?
 - Should people discovery be disabled by default for new accounts?
