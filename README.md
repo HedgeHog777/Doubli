@@ -1,5 +1,11 @@
 # Doubli
+<div align="center">
 
+<img src="assets/Screenshot_2.jpg"
+     width="50%"
+     alt="IThinklogo">
+
+<br>
 **Find someone to do things with.**
 
 Doubli is an open-source, activity-first social discovery platform built around a simple idea: meeting people should start with something you want to do together—not an endless stream of profiles to rate.
