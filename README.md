@@ -2,7 +2,7 @@
 <div align="center">
 
 <img src="assets/Screenshot_2.jpg"
-     width="50%"
+     width="30%"
      alt="IThinklogo">
 
 <br>
